@@ -500,6 +500,207 @@ export const blogData = {
         "Practical restaurant interior design ideas for layout, lighting and seating, plus tips for choosing restaurant interior designers in Nagpur.",
       metaKeywords: "restaurant interior design ideas, restaurant interior designers in Nagpur",
     },
+    {
+      slug: "do-dark-colours-make-a-room-look-small",
+      title: "Dark Colours Make a Room Small: True or False? The Complete Guide",
+      excerpt:
+        "Do dark colours really make a room feel smaller? Learn how light, undertones, finishes and furniture shape the effect, with room-by-room ideas for Indian homes.",
+      body: [],
+      content: [
+        {
+          type: "paragraph",
+          text: "You have probably heard this advice many times: paint a small room dark and it will shrink. It sounds logical, and for years designers repeated it. But step into a well-planned room with deep green, navy or chocolate-brown walls and it can feel rich, cosy and surprisingly spacious. So is the rule true or false? The honest answer is that it depends, and this guide shows you exactly what it depends on, so you can decide with confidence.",
+        },
+        { type: "heading", text: "The Short Verdict" },
+        {
+          type: "paragraph",
+          text: "As a hard rule, it is mostly false. Dark colours absorb light, so walls can feel a little closer. But they also blur corners and shadows, which can make a room feel deeper and more intentional. The final effect comes from daylight, finish, lighting and furniture working together, not from the paint colour alone.",
+        },
+        { type: "heading", text: "The Science Behind It: Light, Colour and Perception" },
+        {
+          type: "paragraph",
+          text: "Every paint colour has a light reflectance value, or LRV, on a scale from 0 (absorbs all light) to 100 (reflects all light). Light colours have a high LRV and bounce daylight around the room, which is why white and cream make spaces look open. Dark colours have a low LRV, so they take in more light and the room gets less natural brightness.",
+        },
+        {
+          type: "paragraph",
+          text: "Perception adds another layer. Light colours seem to move away from us, while dark colours seem to come closer, which is why deep walls can feel snug. Undertones matter too. A deep green with a warm undertone feels soft and welcoming, while a flat grey with a cold undertone can feel heavy. Surface finish, the direction of your windows and the colour of your lamps all change the result further.",
+        },
+        { type: "heading", text: "Why Dark Colours Can Make a Room Feel Bigger" },
+        {
+          type: "image",
+          src: "/assets/Blog/dark-colours-living-room.png",
+          alt: "Moody living room with dark teal walls, warm lighting and a bright red sofa",
+        },
+        {
+          type: "list",
+          items: [
+            "Edges disappear. Dark shades soften corners and shadows, so the walls seem to fade back instead of standing out.",
+            "Windows become the star. Against deep walls, bright windows and views draw the eye outward, so the room feels less confined.",
+            "Colour drenching creates flow. Painting walls, ceiling and trim in one shade removes harsh lines and makes the room feel continuous.",
+            "It looks intentional. A small room in a bold colour looks like a confident design choice rather than a space that is hiding its size.",
+          ],
+        },
+        {
+          type: "paragraph",
+          text: "Deep earthy tones such as olive, moss green, terracotta and chocolate brown are also part of the 2026 and 2027 trend, so the look feels current.",
+        },
+        { type: "heading", text: "When Dark Colours Struggle" },
+        {
+          type: "list",
+          items: [
+            "Windowless rooms with no lighting plan.",
+            "Very low ceilings, especially if you also plan to paint the ceiling dark.",
+            "Rooms used mostly in the daytime that receive poor natural light.",
+            "Flat, cold greys and blacks without any warmth in the undertone.",
+          ],
+        },
+        { type: "heading", text: "Room-by-Room Guide for Indian Homes" },
+        {
+          type: "paragraph",
+          text: "Living room. Use a dark feature wall behind the sofa or TV, and keep the other walls lighter. Pair deep shades with wooden furniture and warm lamps for an evening-friendly mood.",
+        },
+        {
+          type: "paragraph",
+          text: "Bedroom. Deep colours suit bedrooms because they feel cocooning at night. A dark headboard wall in navy, green or brown works beautifully with light bedding.",
+        },
+        {
+          type: "paragraph",
+          text: "Dining area. A moody shade makes the dining area feel like a special space. Add a statement pendant light above the table.",
+        },
+        {
+          type: "paragraph",
+          text: "Entrance foyer. A small foyer in a rich colour makes a bold first impression and hides scuffs better than pale walls.",
+        },
+        {
+          type: "paragraph",
+          text: "Study or home office. Dark walls reduce distraction and feel focused. Make sure you have a good task light on the desk.",
+        },
+        {
+          type: "paragraph",
+          text: "Kitchen. Dark cabinets in green, navy or charcoal look premium. Balance them with light countertops and bright under-cabinet lighting so work areas stay clear.",
+        },
+        {
+          type: "paragraph",
+          text: "Powder room or bathroom. Small bathrooms are the easiest place to go dark. A deep shade with warm lighting and a good mirror feels like a boutique hotel.",
+        },
+        {
+          type: "image",
+          src: "/assets/Blog/warm-dark-interior-lighting.png",
+          alt: "Warmly lit lounge with earthy brown walls, large windows and soft seating",
+        },
+        { type: "heading", text: "Colour Palettes That Work" },
+        {
+          type: "list",
+          items: [
+            "Deep green + brass + warm white: classic, calm and elegant.",
+            "Navy + natural wood + cream: balanced and timeless.",
+            "Chocolate brown + beige + gold accents: warm and luxurious.",
+            "Terracotta or rust + olive: earthy and very Indian in feel.",
+            "Warm charcoal + oak + soft white: modern and understated.",
+          ],
+        },
+        { type: "heading", text: "Finish Matters" },
+        {
+          type: "paragraph",
+          text: "Matte finishes look soft and velvety and hide wall imperfections. A subtle sheen bounces a little more light, which helps in smaller or dimmer rooms. Textured finishes such as limewash add depth and make dark colours look richer instead of flat.",
+        },
+        { type: "heading", text: "The Lighting Playbook" },
+        {
+          type: "paragraph",
+          text: "Lighting decides whether a dark room feels cosy or gloomy. Use these layers together:",
+        },
+        {
+          type: "image",
+          src: "/assets/Blog/dark-wall-sconce-lighting.png",
+          alt: "Warm wall sconce illuminating a dark textured interior wall",
+        },
+        {
+          type: "list",
+          items: [
+            "Ambient light: warm white bulbs, around 2700K to 3000K, for a soft overall glow.",
+            "Task light: focused lights over desks, vanities and cooking areas.",
+            "Accent light: wall washers, picture lights or LED strips that make dark walls glow.",
+            "Decorative light: pendants and table lamps that add warmth and personality.",
+          ],
+        },
+        {
+          type: "paragraph",
+          text: "Add dimmers so you can change the mood between day and night.",
+        },
+        { type: "heading", text: "Furniture and Styling" },
+        {
+          type: "paragraph",
+          text: "Keep the walls dark and make furniture, rugs and curtains lighter. Mirrors bounce light across the room, and metallic accents in brass or gold add sparkle. Open shelves with light-coloured décor pop against deep walls. Light floors balance the weight of dark walls.",
+        },
+        { type: "heading", text: "Common Mistakes to Avoid" },
+        {
+          type: "list",
+          items: [
+            "Choosing a dark colour from a small swatch and never testing it on the wall.",
+            "Using flat black or cold grey with no warm element anywhere.",
+            "Skipping lighting changes after painting.",
+            "Making everything dark, with no lighter furniture or rug for contrast.",
+            "Painting a very low ceiling dark in a room that already feels tight.",
+          ],
+        },
+        { type: "heading", text: "Step-by-Step: How to Go Dark Safely" },
+        {
+          type: "list",
+          items: [
+            "Check how much natural light the room gets and from which direction.",
+            "Choose two or three shades with warm, rich undertones.",
+            "Paint large sample patches on two different walls.",
+            "Observe them in morning, afternoon and evening light.",
+            "Decide whether to drench the room or use a feature wall.",
+            "Plan lighting and furniture colours before painting.",
+            "Choose the finish that suits the room's light.",
+          ],
+        },
+        { type: "heading", text: "Get Expert Help Before You Paint" },
+        {
+          type: "paragraph",
+          text: "Paint is the easiest change to make and one of the hardest to undo, and the right choice depends on your room's light, size, furniture and the way your family uses it. A professional plans colour together with lighting, finishes and layout, so the result looks right in real daylight and at night.",
+        },
+        {
+          type: "paragraph",
+          text: "If you are searching for the best home interior designer or the best interior in Manish Nagar, ask to see how they handle colour in rooms similar to yours, and how they plan lighting around it. At Art Interiorz, our Manish Nagar studio works on colour, lighting and materials as one connected design, so you do not have to guess. Visit us or get in touch to discuss your home.",
+          parts: [
+            { text: "If you are searching for the " },
+            { text: "best home interior designer", href: "https://www.artinteriorz.com/" },
+            { text: " or the best interior in Manish Nagar, ask to see how they handle colour in rooms similar to yours, and how they plan lighting around it. At Art Interiorz, our Manish Nagar studio works on colour, lighting and materials as one connected design, so you do not have to guess. Visit us or get in touch to discuss your home." },
+          ],
+        },
+        { type: "heading", text: "Frequently Asked Questions (FAQs)" },
+        { type: "heading", text: "Do dark colours make a room look smaller?" },
+        {
+          type: "paragraph",
+          text: "They can in rooms with very little light, but with good lighting and the right undertone, they can make a room feel deeper, cosier and more premium.",
+        },
+        { type: "heading", text: "Which dark colours suit small rooms?" },
+        {
+          type: "paragraph",
+          text: "Deep green, navy, chocolate brown, plum and warm charcoal work well because their undertones add richness. Flat greys tend to feel dull.",
+        },
+        { type: "heading", text: "Should I paint the ceiling dark too?" },
+        {
+          type: "paragraph",
+          text: "Colour drenching, which uses the same shade on the walls and ceiling, creates a seamless look. It works best when the ceiling is not very low. If the room already feels tight, keep the ceiling lighter.",
+        },
+        { type: "heading", text: "How do I test a dark colour before painting the whole room?" },
+        {
+          type: "paragraph",
+          text: "Paint large sample patches on two different walls and check them in morning, afternoon and evening light. A designer can also help you judge how the colour will react to your lighting and furniture.",
+        },
+      ],
+      category: "Guides",
+      readTime: "8 min read",
+      date: "December 10, 2026",
+      image: "/assets/Blog/dark-colours-living-room.png",
+      metaTitle: "Do Dark Colours Make a Room Look Small? Complete Guide",
+      metaDescription:
+        "Do dark colours shrink a room? A complete guide to using deep colours in Indian homes, with room-by-room ideas, palettes, lighting tips and common mistakes.",
+      metaKeywords: "best home interior designer",
+    },
     // {
     //   slug: "interior-design-cost-nagpur",
     //   title: "Interior Design Cost in Nagpur — A Transparent Breakdown",
