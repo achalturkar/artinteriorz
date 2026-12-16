@@ -33,6 +33,231 @@ export const blogData = {
     "Notes, guides and inspiration from the Art Interiorz studio — on materials, modular kitchens, renovation, hospitality and the craft of living beautifully.",
   posts: ([
     {
+      slug: "how-to-design-a-modern-luxury-home",
+      title:
+        "How to Design a Modern Luxury Home: Living, Dining, Kitchen, Bedrooms and Pooja Room",
+      excerpt:
+        "A room-by-room guide to modern luxury home design, with practical advice on layout, materials, lighting and 2027 trends.",
+      body: [],
+      content: [
+        {
+          type: "paragraph",
+          text: "A luxury home today is not about gold finishes or crowded showpieces. It is about comfort, good materials and careful details that you notice slowly, the longer you live there. This guide to modern luxury home design goes room by room and tells you what to do, what to avoid, and which 2027 trends are worth using.",
+        },
+        { type: "heading", text: "The Big Idea in One Minute" },
+        {
+          type: "list",
+          items: [
+            "Calm over crowded: fewer objects, better quality.",
+            "Warm over cold: beige, soft green, olive, terracotta and brown instead of stark white and grey.",
+            "Consistent over random: repeat the same few materials in every room.",
+            "Layered light over one light: soft glow from several sources.",
+            "Handmade over mass-made: jaali, brass, wood and stone add character.",
+          ],
+        },
+        { type: "heading", text: "Start with Four Decisions" },
+        {
+          type: "paragraph",
+          text: "Before buying a single piece of furniture, decide these four things. They shape every room that follows.",
+        },
+        {
+          type: "list",
+          items: [
+            "Layout. Keep the home open, but clearly divide it into living, dining and private zones so each space has its own purpose.",
+            "Colour. Choose a warm base such as cream or beige, then add one or two deeper shades like olive, terracotta or brown. Green is the leading colour of 2027, so soft sage or deep forest green will feel current.",
+            "Materials. Pick three or four, for example stone, wood, brass and fluted glass, and repeat them in every room. This is what makes a home feel like one design instead of separate rooms.",
+            "Lighting. Use four layers: ceiling or cove light for the base, task light for reading and work, accent light for walls and art, and decorative fixtures for personality. Choose warm white bulbs (2700K to 3000K) and add dimmers.",
+          ],
+        },
+        {
+          type: "paragraph",
+          text: "Good modern luxury home design comes from repeating a few good choices, not from adding more things.",
+          parts: [
+            { text: "Good " },
+            {
+              text: "modern luxury home design",
+              href: "https://www.artinteriorz.com/services",
+            },
+            { text: " comes from repeating a few good choices, not from adding more things." },
+          ],
+        },
+        { type: "heading", text: "Three Trends Worth Using in 2027" },
+        {
+          type: "list",
+          items: [
+            "Quiet luxury: understated details and warm minimalism instead of loud decoration.",
+            "Handmade touches: jaali, brass, handloom and artisan finishes.",
+            "Collected, not matching: furniture that looks gathered over time rather than bought as one set.",
+          ],
+        },
+        { type: "heading", text: "Living Room" },
+        {
+          type: "paragraph",
+          text: "The living room is where guests form their first impression, so give it one clear focus.",
+        },
+        {
+          type: "image",
+          src: "/assets/Blog/modern-luxury-home-design.png",
+          alt: "Warm modern luxury living room with timber details, natural light and relaxed seating",
+        },
+        {
+          type: "list",
+          items: [
+            "Do: Arrange seating so people face each other, not only the TV. Keep about 40 to 45 cm between the sofa and coffee table.",
+            "Do: Make one feature wall in stone, fluted wood or textured plaster, and keep the other walls calm.",
+            "Do: Add one hero piece, such as a sculptural chair or a large artwork.",
+            "Do: Layer cove lights, floor lamps and wall lights.",
+            "Do: Hide TV wiring inside a clean media unit.",
+            "Avoid: many small decor items that make the room look busy.",
+          ],
+        },
+        { type: "heading", text: "Dining Area" },
+        {
+          type: "paragraph",
+          text: "Let the table be the centrepiece.",
+        },
+        {
+          type: "list",
+          items: [
+            "Do: Choose a solid wood or stone table with comfortable upholstered chairs.",
+            "Do: Leave about 90 cm behind each chair so it can be pulled out easily.",
+            "Do: Hang one statement pendant or chandelier roughly 75 to 90 cm above the table.",
+            "Do: Add a crockery unit with backlit glass doors, and keep the lighting dimmable.",
+            "Avoid: a table too large for the room, which blocks movement.",
+          ],
+        },
+        { type: "heading", text: "Kitchen" },
+        {
+          type: "paragraph",
+          text: "A luxury kitchen must look elegant and still handle daily Indian cooking.",
+        },
+        {
+          type: "list",
+          items: [
+            "Do: Use handleless cabinets in matte, wood or deep green finishes.",
+            "Do: Add a stone countertop, and an island if space allows.",
+            "Do: Hide appliances behind panels and use tall units for storage.",
+            "Do: Install a strong chimney and plan good ventilation.",
+            "Do: Consider a glass sliding door, so the kitchen stays connected to the dining area while smoke stays inside.",
+            "Do: Add under-cabinet lights for clear working light.",
+            "Avoid: a fully open kitchen without strong ventilation, because Indian cooking creates smoke and smell.",
+          ],
+        },
+        { type: "heading", text: "Master Bedroom" },
+        {
+          type: "paragraph",
+          text: "Think of a quiet hotel suite.",
+        },
+        {
+          type: "list",
+          items: [
+            "Do: Make the bed wall special with upholstered panels, fluted wood or a soft textured finish.",
+            "Do: Use three lights: bedside, cove and reading.",
+            "Do: Add a small sitting nook near the window.",
+            "Do: Use blackout curtains with sheers to control light.",
+            "Walk-in wardrobe: plan shelves, drawers, a mirror and good lighting, so it feels like a boutique.",
+            "Master bathroom: separate wet and dry zones, use stone or large tiles, and add warm lighting and a vanity with hidden storage.",
+            "Avoid: placing a work desk and TV in the bedroom, which breaks the calm.",
+          ],
+        },
+        { type: "heading", text: "Guest and Kids' Bedrooms" },
+        {
+          type: "paragraph",
+          text: "Guest room: a comfortable bed, bedside lights and a small storage corner, so visitors feel at home.",
+        },
+        {
+          type: "paragraph",
+          text: "Kids' room: safe, durable furniture that grows with the child, in colours that match the rest of the home.",
+        },
+        { type: "heading", text: "Pooja Room (Devghar)" },
+        {
+          type: "paragraph",
+          text: "A modern devghar should feel calm, not crowded.",
+        },
+        {
+          type: "list",
+          items: [
+            "Do: Place it in the northeast, east or north if possible.",
+            "Do: Choose a wall-mounted unit or niche, which saves floor space.",
+            "Do: Use a backlit jaali panel, marble or wood, with brass details.",
+            "Do: Add warm, soft light and drawers to hide pooja items.",
+            "Avoid: placing it under a staircase, inside a bedroom or behind a bathroom wall.",
+          ],
+        },
+        { type: "heading", text: "Foyer (Entrance)" },
+        {
+          type: "paragraph",
+          text: "The foyer sets the tone for the whole house. Add a console, a mirror, good lighting and closed storage for shoes, so the entrance always looks tidy.",
+        },
+        { type: "heading", text: "Plan for Nagpur's Climate" },
+        {
+          type: "paragraph",
+          text: "Nagpur has hot summers and humid monsoons. Use stone and vitrified surfaces, moisture-resistant plywood with sealed edges, and plan good cross-ventilation. A thoughtful luxury interior designer in Nagpur builds this in from the start, so your home stays beautiful in every season.",
+          parts: [
+            { text: "Nagpur has hot summers and humid monsoons. Use stone and vitrified surfaces, moisture-resistant plywood with sealed edges, and plan good cross-ventilation. A thoughtful " },
+            {
+              text: "luxury interior designer in Nagpur",
+              href: "https://www.artinteriorz.com/blog/interior-design-trends-2026-japandi-warm-minimalism",
+            },
+            { text: " builds this in from the start, so your home stays beautiful in every season." },
+          ],
+        },
+        { type: "heading", text: "How to Start Your Project" },
+        {
+          type: "list",
+          items: [
+            "List your needs: rooms, family size and how you use each space.",
+            "Collect pictures: save styles and colours you like.",
+            "Fix the layout: plan zones, furniture and storage on paper first.",
+            "Select materials and lighting: keep the palette small.",
+            "Choose the right designer: look for someone who plans design and execution together.",
+          ],
+        },
+        {
+          type: "paragraph",
+          text: "If you are searching for a luxury interior designer in Nagpur, ask to see completed homes and how they handle lighting, materials and handover. At Art Interiorz, we plan the whole home as one connected design, from the living room to the devghar. Visit our Manish Nagar studio or get in touch to begin. In the end, modern luxury home design is simple: comfort, craft and calm in every room.",
+          parts: [
+            { text: "If you are searching for a " },
+            {
+              text: "luxury interior designer in Nagpur",
+              href: "https://www.artinteriorz.com/services",
+            },
+            { text: ", ask to see completed homes and how they handle lighting, materials and handover. At Art Interiorz, we plan the whole home as one connected design, from the living room to the devghar. Visit our Manish Nagar studio or get in touch to begin. In the end, modern luxury home design is simple: comfort, craft and calm in every room." },
+          ],
+        },
+        { type: "heading", text: "Frequently Asked Questions (FAQs)" },
+        { type: "heading", text: "What is modern luxury home design?" },
+        {
+          type: "paragraph",
+          text: "It combines clean, modern lines with premium materials, warm colours, layered lighting and fine detail. The focus is on comfort and quality, not on showy decoration.",
+        },
+        { type: "heading", text: "Which colours suit luxury homes in 2027?" },
+        {
+          type: "paragraph",
+          text: "Warm neutrals, soft sage, olive, forest green, terracotta and earthy brown work well. Pair them with natural stone, wood and brass.",
+        },
+        { type: "heading", text: "How do I design a pooja room in a luxury home?" },
+        {
+          type: "paragraph",
+          text: "Place it in the northeast, east or north if possible. Use a wall-mounted unit or niche, a backlit jaali panel, marble or wood with brass, warm lighting and hidden storage.",
+        },
+        { type: "heading", text: "How do I choose a luxury interior designer in Nagpur?" },
+        {
+          type: "paragraph",
+          text: "Check their completed homes, ask how they choose materials and lighting, and confirm that they manage design and execution together. They should also plan for Nagpur's heat and monsoon.",
+        },
+      ],
+      category: "Guides",
+      readTime: "8 min read",
+      date: "December 16, 2026",
+      image: "/assets/Blog/modern-luxury-home-design.png",
+      metaTitle: "How to Design a Modern Luxury Home: Room-by-Room Guide",
+      metaDescription:
+        "A clear room-by-room guide to modern luxury home design: living room, dining, kitchen, bedrooms and pooja room, with 2027 trends.",
+      metaKeywords:
+        "modern luxury home design, luxury interior designer in Nagpur, modern home interior design",
+    },
+    {
       slug: "thoughtful-home-design",
       title: "Where Dream Homes Begin with Thoughtful Design",
       excerpt:
