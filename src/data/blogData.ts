@@ -97,8 +97,8 @@ export const blogData = {
         },
         {
           type: "image",
-          src: "/assets/Blog/modern-luxury-home-design.png",
-          alt: "Warm modern luxury living room with timber details, natural light and relaxed seating",
+          src: "/assets/Blog/luxury-living-room.png",
+          alt: "Warm modern luxury living room with layered lighting and sculptural furniture",
         },
         {
           type: "list",
@@ -117,6 +117,11 @@ export const blogData = {
           text: "Let the table be the centrepiece.",
         },
         {
+          type: "image",
+          src: "/assets/Blog/luxury-dining-area.png",
+          alt: "Elegant dining area with a round table, statement chandelier and floral accents",
+        },
+        {
           type: "list",
           items: [
             "Do: Choose a solid wood or stone table with comfortable upholstered chairs.",
@@ -130,6 +135,11 @@ export const blogData = {
         {
           type: "paragraph",
           text: "A luxury kitchen must look elegant and still handle daily Indian cooking.",
+        },
+        {
+          type: "image",
+          src: "/assets/Blog/luxury-kitchen.png",
+          alt: "Modern luxury kitchen with warm wood framing and soft sage cabinetry",
         },
         {
           type: "list",
@@ -147,6 +157,11 @@ export const blogData = {
         {
           type: "paragraph",
           text: "Think of a quiet hotel suite.",
+        },
+        {
+          type: "image",
+          src: "/assets/Blog/luxury-master-bedroom.png",
+          alt: "Luxury master bedroom with sage accents, upholstered bed and warm pendant light",
         },
         {
           type: "list",
@@ -189,6 +204,11 @@ export const blogData = {
           type: "paragraph",
           text: "The foyer sets the tone for the whole house. Add a console, a mirror, good lighting and closed storage for shoes, so the entrance always looks tidy.",
         },
+        {
+          type: "image",
+          src: "/assets/Blog/luxury-foyer.png",
+          alt: "Modern luxury foyer with blue console, marble artwork and warm brass lighting",
+        },
         { type: "heading", text: "Plan for Nagpur's Climate" },
         {
           type: "paragraph",
@@ -212,6 +232,11 @@ export const blogData = {
             "Select materials and lighting: keep the palette small.",
             "Choose the right designer: look for someone who plans design and execution together.",
           ],
+        },
+        {
+          type: "image",
+          src: "/assets/Blog/luxury-home-planning.png",
+          alt: "Interior designer reviewing detailed home plans in a design studio",
         },
         {
           type: "paragraph",
@@ -250,7 +275,7 @@ export const blogData = {
       category: "Guides",
       readTime: "8 min read",
       date: "December 16, 2026",
-      image: "/assets/Blog/modern-luxury-home-design.png",
+      image: "/assets/Blog/luxury-living-room.png",
       metaTitle: "How to Design a Modern Luxury Home: Room-by-Room Guide",
       metaDescription:
         "A clear room-by-room guide to modern luxury home design: living room, dining, kitchen, bedrooms and pooja room, with 2027 trends.",
