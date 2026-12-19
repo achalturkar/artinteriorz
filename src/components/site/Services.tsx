@@ -15,7 +15,7 @@ const serviceImages = [
 
 export function Services() {
   return (
-    <section id="services" className="relative py-28 lg:py-40 bg-ivory">
+    <section id="services" className="relative py-8 lg:py-20 bg-ivory">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         {/* Header */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-10 mb-20">

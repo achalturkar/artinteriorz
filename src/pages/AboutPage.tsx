@@ -23,7 +23,7 @@ export default function AboutPage() {
       <PageHero title={d.hero.title} crumb={d.hero.crumb} image={d.hero.image} />
 
       {/* Intro */}
-      <section className="py-28 lg:py-40 bg-warm-white">
+      <section className="py-8 lg:py-20 bg-warm-white">
         <div className="mx-auto max-w-7xl px-6 lg:px-10 grid lg:grid-cols-12 gap-16 items-center">
           <Reveal className="lg:col-span-5">
             <div className="aspect-[4/5] overflow-hidden">
@@ -70,7 +70,7 @@ export default function AboutPage() {
       </section>
 
       {/* Popular services */}
-      <section className="py-28 lg:py-40 bg-ivory">
+      <section className="py-8 lg:py-20 bg-ivory">
         <div className="mx-auto max-w-7xl px-6 lg:px-10">
           <div className="max-w-2xl mb-20">
             <Reveal><SectionLabel>{d.popularServices.label}</SectionLabel></Reveal>
@@ -108,7 +108,7 @@ export default function AboutPage() {
       </section>
 
       {/* Founders — using the actual founders photo */}
-      <section className="py-28 lg:py-40 bg-warm-white">
+      <section className="py-8 lg:py-20 bg-warm-white">
         <div className="mx-auto max-w-7xl px-6 lg:px-10 grid lg:grid-cols-12 gap-16 items-center">
           {/* Founders photo */}
           <Reveal className="lg:col-span-5">

@@ -1,6 +1,7 @@
 import { type ReactNode } from "react";
 import { Navbar } from "@/components/site/Navbar";
 import { Footer } from "@/components/site/Footer";
+import { HomeWelcomeBanner } from "@/components/site/HomeWelcomeBanner";
 
 export default function Layout({ children }: { children: ReactNode }) {
   return (
@@ -8,6 +9,7 @@ export default function Layout({ children }: { children: ReactNode }) {
       <Navbar />
       <main className="flex-1">{children}</main>
       <Footer />
+      <HomeWelcomeBanner />
     </div>
   );
 }

@@ -23,16 +23,18 @@ export default function HomePage() {
 
   return (
     <SiteShell>
-      <Hero />
-      <About />
-      <Services />
-      <WhyChooseUs />
-      <HowItWorks />
-      <HappyClients />
-      {/* <Portfolio /> */}
-      <Testimonials />
-      <GoogleReviews />
-      <Contact fullWidthMap />
+      <div className="home-page">
+        <Hero />
+        <About />
+        <Services />
+        <WhyChooseUs />
+        <HowItWorks />
+        <HappyClients />
+        {/* <Portfolio /> */}
+        <Testimonials />
+        <GoogleReviews />
+        <Contact fullWidthMap />
+      </div>
     </SiteShell>
   );
 }

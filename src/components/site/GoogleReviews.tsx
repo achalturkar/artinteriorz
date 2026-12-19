@@ -1,13 +1,13 @@
 import { useCallback, useEffect, useState } from "react";
 import useEmblaCarousel from "embla-carousel-react";
-import { ArrowUpRight, ChevronLeft, ChevronRight, Star } from "lucide-react";
+import { ArrowUpRight, ChevronLeft, ChevronRight, Sparkles, Star } from "lucide-react";
 import { Reveal, SectionLabel } from "./Reveal";
 import { googleMapsReviewsUrl } from "@/lib/googleMaps";
 import { googleReviews } from "@/data/googleReviewsData";
 
 function GoogleWordmark() {
   return (
-    <span aria-label="Google" className="inline-flex font-sans text-xl font-semibold tracking-tight">
+    <span aria-label="Google" className="inline-flex font-sans text-lg font-semibold tracking-tight">
       <span className="text-[#4285f4]">G</span>
       <span className="text-[#ea4335]">o</span>
       <span className="text-[#fbbc05]">o</span>
@@ -27,7 +27,7 @@ function StarRating({ rating }: { rating: number }) {
       {Array.from({ length: 5 }, (_, index) => (
         <Star
           key={index}
-          size={16}
+          size={14}
           fill={index < rating ? "currentColor" : "none"}
           strokeWidth={index < rating ? 0 : 1.5}
           aria-hidden="true"
@@ -45,6 +45,8 @@ export function GoogleReviews() {
   });
   const [selectedIndex, setSelectedIndex] = useState(0);
   const [snapCount, setSnapCount] = useState(0);
+  const [isHovered, setIsHovered] = useState(false);
+  const [isFocused, setIsFocused] = useState(false);
 
   const updateCarouselState = useCallback(() => {
     if (!carouselApi) return;
@@ -65,10 +67,17 @@ export function GoogleReviews() {
     };
   }, [carouselApi, updateCarouselState]);
 
+  useEffect(() => {
+    if (!carouselApi || isHovered || isFocused) return;
+
+    const timeoutId = window.setTimeout(() => carouselApi.scrollNext(), 5000);
+    return () => window.clearTimeout(timeoutId);
+  }, [carouselApi, isFocused, isHovered, selectedIndex]);
+
   return (
     <section
       aria-labelledby="google-reviews-heading"
-      className="overflow-hidden bg-warm-white py-24 lg:py-32"
+      className="overflow-hidden bg-ivory py-24 lg:py-32"
     >
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         <div className="flex flex-col items-start justify-between gap-8 md:flex-row md:items-end">
@@ -107,6 +116,15 @@ export function GoogleReviews() {
         <div
           className="mt-12 overflow-hidden"
           ref={carouselRef}
+          onMouseEnter={() => setIsHovered(true)}
+          onMouseLeave={() => setIsHovered(false)}
+          onFocusCapture={() => setIsFocused(true)}
+          onBlurCapture={(event) => {
+            const nextTarget = event.relatedTarget;
+            if (!(nextTarget instanceof Node) || !event.currentTarget.contains(nextTarget)) {
+              setIsFocused(false);
+            }
+          }}
           role="region"
           aria-roledescription="carousel"
           aria-label="Google customer reviews"
@@ -119,31 +137,36 @@ export function GoogleReviews() {
                 role="group"
                 aria-roledescription="slide"
               >
-                <article className="group relative flex h-full min-h-[390px] flex-col overflow-hidden rounded-2xl border border-[#e9e1d3] bg-white p-6 shadow-[0_12px_35px_rgba(47,39,26,0.06)] transition-all duration-300 hover:-translate-y-1 hover:border-[#d8c49d] hover:shadow-[0_22px_50px_rgba(47,39,26,0.12)] sm:p-7">
+                <article className="group relative flex h-full min-h-[360px] flex-col overflow-hidden rounded-[1.25rem] border border-[#e9e1d3] bg-gradient-to-br from-white via-white to-[#fdfbf7] p-5 shadow-[0_10px_30px_rgba(47,39,26,0.07)] transition-all duration-300 hover:-translate-y-1 hover:border-[#d8c49d] hover:shadow-[0_22px_50px_rgba(47,39,26,0.12)] sm:p-6">
                   <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-[#c5a46d] via-[#f2dfb6] to-[#c5a46d]" />
 
                   <div className="flex items-center justify-between gap-4">
                     <GoogleWordmark />
-                    <span className="rounded-full bg-[#f8f6f1] px-3 py-1.5 text-[11px] font-medium text-muted-foreground">
+                    <span className="rounded-full bg-[#f8f6f1] px-2.5 py-1 text-[10px] font-medium text-muted-foreground">
                       {review.date}
                     </span>
                   </div>
 
-                  <div className="mt-5 flex items-center gap-2">
-                    <div className="rounded-full bg-[#fff8e8] px-3 py-2">
+                  <div className="mt-4 flex items-center gap-2">
+                    <div className="rounded-full bg-[#fff1ce] px-3 py-1.5">
                       <StarRating rating={review.rating} />
                     </div>
-                    <span className="text-xs font-semibold text-charcoal">{review.rating}.0</span>
+                    <span className="text-sm font-bold text-charcoal">{review.rating.toFixed(1)}</span>
                   </div>
 
-                  <div className="relative mt-5 flex-1 rounded-xl bg-[#faf8f3] p-5">
+                  <div className="relative mt-4 flex-1 rounded-xl border-l-[3px] border-[#c5a46d] bg-[#faf7ef] px-4 py-4 sm:px-5 sm:py-5">
+                    <Sparkles
+                      size={16}
+                      aria-hidden="true"
+                      className="absolute right-4 top-4 text-[#c5a46d]/60 transition-transform duration-300 group-hover:rotate-12 group-hover:scale-110"
+                    />
                     <span
-                      className="mb-1 block font-display text-4xl leading-none text-[#c5a46d]/70"
+                      className="mb-1 block font-display text-4xl leading-[0.8] text-[#c5a46d]/75"
                       aria-hidden="true"
                     >
                       “
                     </span>
-                    <p className="line-clamp-7 whitespace-pre-line text-sm leading-7 text-charcoal/80">
+                    <p className="line-clamp-7 whitespace-pre-line text-[14px] leading-6 text-charcoal/80">
                       {review.text}
                     </p>
                   </div>
@@ -152,15 +175,15 @@ export function GoogleReviews() {
                     href={googleMapsReviewsUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="mt-4 inline-flex w-fit items-center gap-1 text-xs font-semibold text-charcoal/60 transition-colors hover:text-[#a47b3c]"
+                    className="mt-3 inline-flex w-fit items-center gap-1.5 text-xs font-semibold text-[#a47b3c] transition-colors hover:text-charcoal"
                     aria-label={`Read ${review.name}'s review on Google`}
                   >
                     Read on Google <ArrowUpRight size={13} />
                   </a>
 
-                  <div className="mt-5 flex items-center gap-3 border-t border-[#eee9df] pt-4">
+                  <div className="mt-4 flex items-center gap-3 border-t border-dashed border-[#dfd4bf] pt-4">
                     <span
-                      className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[#d6bd8b] to-[#a9874f] text-sm font-semibold text-white shadow-sm"
+                      className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[#d6bd8b] to-[#a9874f] text-sm font-semibold text-white shadow-sm ring-1 ring-[#c5a46d] ring-offset-2 ring-offset-white"
                       aria-hidden="true"
                     >
                       {review.name.charAt(0)}

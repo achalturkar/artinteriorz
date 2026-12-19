@@ -133,3 +133,14 @@
   .border-gold { border-color: var(--gold); }
   .border-warm-white { border-color: var(--warm-white); }
 }
+
+.home-page > #about,
+.home-page > #services,
+.home-page > #why-choose-us,
+.home-page > #how-it-works,
+.home-page > #happy-clients,
+.home-page > #testimonials,
+.home-page > section[aria-labelledby="google-reviews-heading"],
+.home-page > #contact {
+  padding-block: clamp(3rem, 5vw, 5rem);
+}

@@ -2,7 +2,7 @@ export const aboutPageData = {
   hero: {
     title: "About Us",
     crumb: "About Us",
-    image: "/assets/about.jpg",
+    image: "/assets/about-contact-hero.png",
   },
   intro: {
     label: "Designing Dreams Since Day One",
