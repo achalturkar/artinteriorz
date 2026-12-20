@@ -1,13 +1,6 @@
-import { Facebook, Instagram, Linkedin, MessageCircle } from "lucide-react";
 import { Link } from "wouter";
 import { footerData } from "@/data/footerData";
-
-const socialIcons: Record<string, typeof Instagram> = {
-  Instagram,
-  Facebook,
-  WhatsApp: MessageCircle,
-  LinkedIn: Linkedin,
-};
+import { SocialLinks } from "@/components/site/SocialLinks";
 
 export function Footer() {
   const year = new Date().getFullYear();
@@ -22,23 +15,10 @@ export function Footer() {
             <p className="mt-5 text-warm-white/60 max-w-sm leading-relaxed">
               {footerData.tagline}
             </p>
-            <div className="mt-8 flex gap-3">
-              {footerData.socials.map((s) => {
-                const Icon = socialIcons[s.label] ?? Instagram;
-                return (
-                  <a
-                    key={s.label}
-                    href={s.href}
-                    aria-label={s.label}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="w-10 h-10 flex items-center justify-center border border-warm-white/15 hover:border-gold hover:text-gold transition-colors"
-                  >
-                    <Icon size={16} strokeWidth={1.4} />
-                  </a>
-                );
-              })}
-            </div>
+            <SocialLinks
+              className="mt-8 flex flex-wrap gap-3"
+              linkClassName="flex h-10 w-10 items-center justify-center border border-warm-white/15 transition-colors hover:border-gold hover:text-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
+            />
           </div>
 
           <div className="md:col-span-3">

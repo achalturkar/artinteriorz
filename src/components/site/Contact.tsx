@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { contactData } from "@/data/contactData";
 import { createWhatsAppSubmissionUrl } from "@/lib/whatsapp";
 import { googleMapsEmbedUrl } from "@/lib/googleMaps";
+import { SocialLinks } from "@/components/site/SocialLinks";
 
 const iconMap = {
   Studio: MapPin,
@@ -15,7 +16,7 @@ const iconMap = {
 export function Contact({ fullWidthMap = false }: { fullWidthMap?: boolean }) {
   return (
     <>
-      <section id="contact" className="relative py-28 lg:py-40 bg-ivory">
+      <section id="contact" className="relative py-16 lg:py-24 bg-ivory">
         <div className="mx-auto max-w-7xl px-6 lg:px-10 grid lg:grid-cols-12 gap-16">
           <div className="lg:col-span-5">
             <Reveal>
@@ -53,15 +54,30 @@ export function Contact({ fullWidthMap = false }: { fullWidthMap?: boolean }) {
               })}
             </div>
 
+            <Reveal delay={0.5}>
+              <div className="mt-12">
+                <div className="text-[10px] tracking-luxury uppercase text-muted-foreground">
+                  Connect With Us
+                </div>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                  Follow our latest projects and studio updates.
+                </p>
+                <SocialLinks
+                  showLabels
+                  brandColors
+                  className="mt-5 flex flex-wrap gap-2"
+                  linkClassName="inline-flex min-h-10 items-center gap-2 border border-border px-3 text-xs text-charcoal transition-colors hover:border-gold hover:bg-gold hover:text-warm-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
+                />
+              </div>
+            </Reveal>
+
             {!fullWidthMap && (
               <Reveal delay={0.5}>
-                <div className="mt-12 overflow-hidden border border-border" style={{ height: "280px" }}>
+                <div className="mt-12 h-[280px] overflow-hidden border border-border">
                   <iframe
                     title="Art Interiorz Studio Location"
                     src={googleMapsEmbedUrl}
-                    width="100%"
-                    height="100%"
-                    style={{ border: 0 }}
+                    className="block h-full w-full min-w-full border-0"
                     allowFullScreen
                     loading="lazy"
                     referrerPolicy="strict-origin-when-cross-origin"
@@ -152,13 +168,11 @@ export function Contact({ fullWidthMap = false }: { fullWidthMap?: boolean }) {
               </div>
             </Reveal>
           </div> */}
-          <div className="w-full h-[min(52vh,480px)] min-h-[320px]">
+          <div className="h-[min(52vh,480px)] min-h-[320px] w-full overflow-hidden">
             <iframe
               title="Art Interiorz Studio Location"
               src={googleMapsEmbedUrl}
-              width="100%"
-              height="100%"
-              style={{ border: 0, display: "block" }}
+              className="block h-full w-full min-w-full border-0"
               allowFullScreen
               loading="lazy"
               referrerPolicy="strict-origin-when-cross-origin"

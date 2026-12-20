@@ -45,7 +45,7 @@ export default function CareerPage() {
         image="/assets/hall.jpg"
       />
 
-      <section className="py-24 lg:py-32 bg-warm-white">
+      <section className="py-16 lg:py-24 bg-warm-white">
         <div className="mx-auto max-w-5xl px-6 lg:px-10 text-center">
           <Reveal>
             <SectionLabel>Work with us</SectionLabel>
@@ -63,7 +63,7 @@ export default function CareerPage() {
         </div>
       </section>
 
-      <section className="pb-24 lg:pb-32 bg-ivory">
+      <section className="pb-16 lg:pb-24 bg-ivory">
         <div className="mx-auto max-w-4xl px-6 lg:px-10">
             <Reveal>
               <div className="rounded-[2rem] border border-border bg-warm-white p-8 md:p-10 shadow-luxury">

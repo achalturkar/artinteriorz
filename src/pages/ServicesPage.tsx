@@ -31,7 +31,7 @@ export default function ServicesPage() {
       />
 
       {/* Featured service categories — alternating image + text */}
-      <section className="py-28 lg:py-40 bg-warm-white">
+      <section className="py-16 lg:py-24 bg-warm-white">
         <div className="mx-auto max-w-7xl px-6 lg:px-10">
           <div className="max-w-2xl mb-20">
             <Reveal><SectionLabel>{serviceCategoriesData.label}</SectionLabel></Reveal>
@@ -105,7 +105,7 @@ export default function ServicesPage() {
       </section>
 
       {/* Full service suite — expandable cards */}
-      <section className="py-28 lg:py-40 bg-ivory">
+      <section className="py-16 lg:py-24 bg-ivory">
         <div className="mx-auto max-w-7xl px-6 lg:px-10">
           <div className="max-w-2xl mb-16">
             <Reveal><SectionLabel>Our Full Suite</SectionLabel></Reveal>
@@ -184,7 +184,7 @@ export default function ServicesPage() {
       </section>
 
       {/* Process steps */}
-      <section className="py-28 lg:py-40 bg-warm-white">
+      <section className="py-16 lg:py-24 bg-warm-white">
         <div className="mx-auto max-w-7xl px-6 lg:px-10">
           <div className="max-w-2xl mb-16">
             <Reveal><SectionLabel>{processData.label}</SectionLabel></Reveal>

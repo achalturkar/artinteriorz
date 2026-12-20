@@ -1,11 +1,6 @@
 import { motion, type Variants } from "framer-motion";
 import type { ReactNode } from "react";
 
-const variants: Variants = {
-  hidden: { opacity: 0, y: 40 },
-  show: { opacity: 1, y: 0, transition: { duration: 0.9, ease: [0.22, 1, 0.36, 1] } },
-};
-
 export function Reveal({
   children,
   delay = 0,
@@ -15,14 +10,21 @@ export function Reveal({
   delay?: number;
   className?: string;
 }) {
+  const variants: Variants = {
+    hidden: { opacity: 0, y: 40 },
+    show: {
+      opacity: 1,
+      y: 0,
+      transition: { duration: 0.9, delay, ease: [0.22, 1, 0.36, 1] },
+    },
+  };
+
   return (
     <motion.div
       variants={variants}
       initial="hidden"
-      animate="show"
       whileInView="show"
       viewport={{ once: true, amount: 0.08 }}
-      transition={{ delay }}
       className={className}
     >
       {children}

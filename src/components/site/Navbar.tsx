@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import { Link, useLocation } from "wouter";
+import { SocialLinks } from "@/components/site/SocialLinks";
 
 const links = [
   { label: "Home", to: "/" },
@@ -16,15 +17,28 @@ const links = [
 
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
+  const [socialBarVisible, setSocialBarVisible] = useState(true);
   const [open, setOpen] = useState(false);
   const [location] = useLocation();
 
   useEffect(() => {
     let ticking = false;
+    let lastScrollY = window.scrollY;
     const onScroll = () => {
       if (!ticking) {
         window.requestAnimationFrame(() => {
-          setScrolled(window.scrollY > 40);
+          const currentScrollY = window.scrollY;
+          setScrolled(currentScrollY > 40);
+
+          if (currentScrollY <= 40) {
+            setSocialBarVisible(true);
+          } else if (currentScrollY < lastScrollY - 2) {
+            setSocialBarVisible(true);
+          } else if (currentScrollY > lastScrollY + 2) {
+            setSocialBarVisible(false);
+          }
+
+          lastScrollY = currentScrollY;
           ticking = false;
         });
         ticking = true;
@@ -52,10 +66,49 @@ export function Navbar() {
       transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
       className={`fixed top-0 inset-x-0 z-50 transition-all duration-500 ${
         scrolled
-          ? "glass border-b border-border/60 py-2 shadow-sm"
-          : "py-4 bg-gradient-to-b from-charcoal/55 to-transparent"
+          ? "glass border-b border-border/60 shadow-sm"
+          : "bg-gradient-to-b from-charcoal/55 to-transparent"
       }`}
     >
+      <motion.div
+        initial={false}
+        animate={{
+          height: socialBarVisible ? 36 : 0,
+          opacity: socialBarVisible ? 1 : 0,
+        }}
+        transition={{ duration: 0.25, ease: "easeInOut" }}
+        aria-hidden={!socialBarVisible}
+        className={`overflow-hidden ${
+          socialBarVisible ? "visible" : "invisible"
+        }`}
+      >
+        <div
+          className={`border-b ${
+            scrolled
+              ? "border-border/40"
+              : "border-warm-white/10 bg-charcoal/20"
+          }`}
+        >
+          <div className="mx-auto flex h-9 max-w-7xl items-center justify-end gap-4 px-6 lg:px-12">
+            <span
+              className={`hidden text-[9px] font-medium uppercase tracking-[0.2em] sm:block ${
+                scrolled ? "text-charcoal/60" : "text-warm-white/70"
+              }`}
+            >
+              Follow us
+            </span>
+            <SocialLinks
+              className="flex items-center gap-1.5"
+              linkClassName={`flex h-7 w-7 items-center justify-center transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold ${
+                scrolled
+                  ? "text-charcoal/65 hover:text-charcoal"
+                  : "text-warm-white/75 hover:text-warm-white"
+              }`}
+            />
+          </div>
+        </div>
+      </motion.div>
+
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-6 lg:px-12 xl:gap-8">
 
         {/* Logo */}

@@ -96,7 +96,7 @@ export function HappyClients() {
   const visibleVideos = videos.slice(page * PER_PAGE, page * PER_PAGE + PER_PAGE);
 
   return (
-    <section id="happy-clients" className="py-24 lg:py-36 bg-ivory overflow-hidden">
+    <section id="happy-clients" className="py-16 lg:py-24 bg-ivory overflow-hidden">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
 
         {/* Header */}

@@ -14,7 +14,7 @@ export function Portfolio() {
       : portfolioData.projects.filter((p) => p.category === active);
 
   return (
-    <section id="portfolio" className="relative py-28 lg:py-40 bg-warm-white">
+    <section id="portfolio" className="relative py-16 lg:py-24 bg-warm-white">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-10 mb-16">
           <div>

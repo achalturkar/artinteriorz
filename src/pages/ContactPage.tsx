@@ -27,7 +27,7 @@ export default function ContactPage() {
       />
       <Contact fullWidthMap />
 
-      <section className="py-28 lg:py-40 bg-warm-white">
+      <section className="py-16 lg:py-24 bg-warm-white">
         <div className="mx-auto max-w-4xl px-6 lg:px-10">
           <div className="text-center mb-16">
             <Reveal><SectionLabel><span className="mx-auto">{faqData.label}</span></SectionLabel></Reveal>

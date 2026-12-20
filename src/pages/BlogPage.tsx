@@ -218,7 +218,7 @@ export default function BlogPage() {
     <SiteShell>
       <PageHero title={blogData.hero.title} crumb={blogData.hero.crumb} image={blogData.hero.image} />
 
-      <section className="py-24 lg:py-32 bg-warm-white">
+      <section className="py-16 lg:py-24 bg-warm-white">
         <div className="mx-auto max-w-7xl px-6 lg:px-10">
           {/* Intro + filters row */}
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-10 mb-16">

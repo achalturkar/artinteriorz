@@ -67,7 +67,7 @@ export default function VendorsPage() {
         image="/assets/hall.jpg"
       />
 
-      <section className="bg-warm-white px-6 py-20 text-center sm:py-24 lg:py-24">
+      <section className="bg-warm-white px-6 py-16 text-center sm:py-20 lg:py-20">
         <div className="mx-auto max-w-3xl">
           <p className="flex items-center justify-center gap-3 text-[11px] font-medium tracking-[0.28em] text-muted-foreground uppercase sm:text-xs">
             <span className="h-px w-7 bg-gold" />
@@ -87,7 +87,7 @@ export default function VendorsPage() {
         </div>
       </section>
 
-      <section className="bg-[#f7f3e9] px-5 py-10 sm:px-6 sm:py-14">
+      <section className="bg-[#f7f3e9] px-5 py-8 sm:px-6 sm:py-12">
         <div className="mx-auto max-w-[540px] rounded-[1.5rem] border border-[#e4ddcf] bg-[#fdfbf7] p-6 shadow-[0_16px_45px_rgba(47,39,26,0.07)] sm:p-8">
           <p className="text-[11px] font-medium tracking-[0.22em] text-muted-foreground uppercase sm:text-xs">
             Vendor / Supplier Registration

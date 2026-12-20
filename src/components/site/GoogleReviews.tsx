@@ -77,7 +77,7 @@ export function GoogleReviews() {
   return (
     <section
       aria-labelledby="google-reviews-heading"
-      className="overflow-hidden bg-ivory py-24 lg:py-32"
+      className="overflow-hidden bg-ivory py-16 lg:py-24"
     >
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         <div className="flex flex-col items-start justify-between gap-8 md:flex-row md:items-end">

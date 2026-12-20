@@ -6,7 +6,7 @@ import { Link } from "wouter";
 
 export function About() {
   return (
-    <section id="about" className="relative py-28 lg:py-40 bg-warm-white overflow-hidden">
+    <section id="about" className="relative py-16 lg:py-24 bg-warm-white overflow-hidden">
       <div className="mx-auto max-w-7xl px-6 lg:px-10 grid lg:grid-cols-12 gap-16 items-center">
 
         {/* Left: image + badge */}

@@ -94,7 +94,7 @@ function ThreeDCubeSymbol() {
 
 export function WhyChooseUs() {
   return (
-    <section id="why-choose-us" className="py-24 lg:py-36 bg-warm-white">
+    <section id="why-choose-us" className="py-16 lg:py-24 bg-warm-white">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
 
         {/* Section header */}

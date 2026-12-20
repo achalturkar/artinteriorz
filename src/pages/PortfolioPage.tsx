@@ -34,7 +34,7 @@ export default function PortfolioPage() {
         image="/assets/livingroom.jpg"
       />
 
-      <section className="py-20 lg:py-28 bg-warm-white">
+      <section className="py-16 lg:py-24 bg-warm-white">
         <div className="mx-auto max-w-7xl px-6 lg:px-10">
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-10 mb-12">
             <div>

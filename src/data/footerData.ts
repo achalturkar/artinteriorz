@@ -1,3 +1,5 @@
+import { googleMapsReviewsUrl } from "@/lib/googleMaps";
+
 export const footerData = {
   brand: "Art Interiorz",
   tagline:
@@ -22,7 +24,9 @@ export const footerData = {
   socials: [
     { label: "Instagram", href: "https://www.instagram.com/artinteriorz" },
     { label: "Facebook", href: "https://www.facebook.com/artinteriorz" },
-    { label: "WhatsApp", href: "https://wa.me/919545002017?text=Hello%2C%20I%20visited%20your%20website%20and%20want%20more%20information." },
+    { label: "YouTube", href: "https://www.youtube.com/@Art_Interiorz" },
     { label: "LinkedIn", href: "https://www.linkedin.com/company/art-interiorz/" },
+    { label: "Google Business", href: googleMapsReviewsUrl },
+    { label: "WhatsApp", href: "https://wa.me/919545002017?text=Hello%2C%20I%20visited%20your%20website%20and%20want%20more%20information." },
   ],
 };

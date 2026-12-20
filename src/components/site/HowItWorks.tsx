@@ -37,7 +37,7 @@ const steps = [
 
 export function HowItWorks() {
   return (
-    <section id="how-it-works" className="py-24 lg:py-36 bg-charcoal overflow-hidden">
+    <section id="how-it-works" className="py-16 lg:py-24 bg-charcoal overflow-hidden">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
         {/* Header */}
         <div className="text-center mb-20">
